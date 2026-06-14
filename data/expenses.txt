@@ -1,0 +1,2 @@
+15-12-2026|sales|150000.000000|i have earned this much amount today
+15-12-2026|food|1200.000000|spent on food
